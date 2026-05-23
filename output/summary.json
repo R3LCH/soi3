@@ -1,0 +1,16 @@
+{
+  "excel":"\/home\/dmitriy\/Projects\/osi3\/output\/music_survey_results.xlsx",
+  "presentation":"\/home\/dmitriy\/Projects\/osi3\/output\/music_survey_presentation.pptx",
+  "report_md":"\/home\/dmitriy\/Projects\/osi3\/build\/report.md",
+  "reference_docx":"\/home\/dmitriy\/Projects\/osi3\/build\/reference.docx",
+  "friedman":{
+    "n_experts":100,
+    "n_objects":8,
+    "friedman_statistic":87.2554296506,
+    "p_value":4.524507276e-16,
+    "kendall_w":0.1246506138,
+    "interpretation":"слабую согласованность экспертов"
+  },
+  "r2":0.6091696774,
+  "alpha":0.7188776248
+}
